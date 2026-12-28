@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T22:36:06+09:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T08:12:06+09:00",
   "rewards": [
     {
       "id": "r1",
@@ -100,59 +100,27 @@
     },
     {
       "id": "r13",
-      "title": "2원 우리",
-      "amt": 2,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261208_2612_1520"
-    },
-    {
-      "id": "r14",
-      "title": "1원 덴프스",
-      "amt": 1,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1155883"
-    },
-    {
-      "id": "r15",
-      "title": "1원 진주햄",
-      "amt": 1,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1002667"
-    },
-    {
-      "id": "r16",
-      "title": "한화손보 캐롯 자동차보험",
-      "amt": 15,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122801_2612_1615"
-    },
-    {
-      "id": "r17",
       "title": "Npay 혜택",
       "amt": 1,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261228"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261229"
     },
     {
-      "id": "r18",
-      "title": "Npay 우리카드",
+      "id": "r14",
+      "title": "제거죠스",
       "amt": 1,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_wooricard_261228"
+      "url": "https://ofw.adison.co/u/naverpay/ads/1313814"
     },
     {
-      "id": "r19",
-      "title": "Npay 해외QR결제 중국",
+      "id": "r15",
+      "title": "뉴트리원",
       "amt": 1,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261228"
+      "url": "https://ofw.adison.co/u/naverpay/ads/1044636"
     }
   ],
   "quiz": [
@@ -306,6 +274,6 @@
       "url": "https://form.naver.com/response/KPHI7f3KADj"
     }
   ],
-  "content_hash": "b860bb54a1c44bd8",
+  "content_hash": "887b85d7997ce65b",
   "errors": []
 }
