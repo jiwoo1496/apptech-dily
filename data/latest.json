@@ -1,25 +1,9 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T20:52:00+09:00",
+  "updated_at": "2026-12-28T22:36:06+09:00",
   "rewards": [
     {
       "id": "r1",
-      "title": "[주간] 연금 혜택 확인",
-      "amt": 20,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://ofw.adison.co/u/naverpay/ads/730013"
-    },
-    {
-      "id": "r2",
-      "title": "한화손보 캐롯 자동차보험",
-      "amt": 15,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122801_2612_1615"
-    },
-    {
-      "id": "r3",
       "title": "[00시] SKT T로밍",
       "amt": 12,
       "unit": "원",
@@ -27,12 +11,28 @@
       "url": "https://ofw.adison.co/u/naverpay/ads/1284617"
     },
     {
-      "id": "r4",
+      "id": "r2",
       "title": "[08시] 모두투어",
       "amt": 12,
       "unit": "원",
       "source": "npaycoin",
       "url": "https://ofw.adison.co/u/naverpay/ads/1287751"
+    },
+    {
+      "id": "r3",
+      "title": "[10시] 즉시적립 혜택",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/67823"
+    },
+    {
+      "id": "r4",
+      "title": "[14시] 매일 브랜드 뽑기",
+      "amt": 10,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/branddraw/?from=pointtab"
     },
     {
       "id": "r5",
@@ -44,78 +44,22 @@
     },
     {
       "id": "r6",
-      "title": "마이카 (최대 12원)",
-      "amt": 12,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://mycar.naver.com/?from=infoPush"
-    },
-    {
-      "id": "r7",
-      "title": "[14시] 매일 브랜드 뽑기",
-      "amt": 10,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/branddraw/?from=pointtab"
-    },
-    {
-      "id": "r8",
-      "title": "결제홈 15초 스크롤 (월5회)",
-      "amt": 10,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://new-m.pay.naver.com/historybenefit/home"
-    },
-    {
-      "id": "r9",
-      "title": "Npay 홈 클릭",
+      "title": "Npay 홈",
       "amt": 3,
       "unit": "원",
       "source": "npaycoin",
       "url": "https://home.pay.naver.com/?from=main_pay_icon"
     },
     {
-      "id": "r10",
-      "title": "Npay 홈 (서브)",
+      "id": "r7",
+      "title": "Npay 홈",
       "amt": 3,
       "unit": "원",
       "source": "npaycoin",
       "url": "https://home.pay.naver.com/?from=pay_main"
     },
     {
-      "id": "r11",
-      "title": "우리 클릭 적립",
-      "amt": 2,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261208_2612_1520"
-    },
-    {
-      "id": "r12",
-      "title": "덴프스",
-      "amt": 1,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1155883"
-    },
-    {
-      "id": "r13",
-      "title": "진주햄",
-      "amt": 1,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1002667"
-    },
-    {
-      "id": "r14",
-      "title": "[10시] 즉시적립 혜택",
-      "amt": 1,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://ofw.adison.co/u/naverpay/ads/67823"
-    },
-    {
-      "id": "r15",
+      "id": "r8",
       "title": "쇼핑라이브",
       "amt": 1,
       "unit": "원",
@@ -123,7 +67,71 @@
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
     },
     {
+      "id": "r9",
+      "title": "연금 혜택 확인 (주간)",
+      "amt": 20,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/730013"
+    },
+    {
+      "id": "r10",
+      "title": "연금 혜택 확인",
+      "amt": 20,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://insurance.pay.naver.com/?inflow=point_category"
+    },
+    {
+      "id": "r11",
+      "title": "결제홈 15초 (월5회)",
+      "amt": 10,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://new-m.pay.naver.com/historybenefit/home"
+    },
+    {
+      "id": "r12",
+      "title": "마이카 최대 12원",
+      "amt": 12,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://mycar.naver.com/?from=infoPush"
+    },
+    {
+      "id": "r13",
+      "title": "2원 우리",
+      "amt": 2,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261208_2612_1520"
+    },
+    {
+      "id": "r14",
+      "title": "1원 덴프스",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1155883"
+    },
+    {
+      "id": "r15",
+      "title": "1원 진주햄",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1002667"
+    },
+    {
       "id": "r16",
+      "title": "한화손보 캐롯 자동차보험",
+      "amt": 15,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122801_2612_1615"
+    },
+    {
+      "id": "r17",
       "title": "Npay 혜택",
       "amt": 1,
       "unit": "원",
@@ -131,7 +139,7 @@
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261228"
     },
     {
-      "id": "r17",
+      "id": "r18",
       "title": "Npay 우리카드",
       "amt": 1,
       "unit": "원",
@@ -139,7 +147,7 @@
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_wooricard_261228"
     },
     {
-      "id": "r18",
+      "id": "r19",
       "title": "Npay 해외QR결제 중국",
       "amt": 1,
       "unit": "원",
@@ -298,6 +306,6 @@
       "url": "https://form.naver.com/response/KPHI7f3KADj"
     }
   ],
-  "content_hash": "4b45d3ed39322474",
+  "content_hash": "b860bb54a1c44bd8",
   "errors": []
 }
