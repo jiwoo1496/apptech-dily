@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T20:52:00+09:00",
+  "rewards": [
+    {
+      "id": "r1",
+      "title": "[주간] 연금 혜택 확인",
+      "amt": 20,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/730013"
+    },
+    {
+      "id": "r2",
+      "title": "한화손보 캐롯 자동차보험",
+      "amt": 15,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122801_2612_1615"
+    },
+    {
+      "id": "r3",
+      "title": "[00시] SKT T로밍",
+      "amt": 12,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1284617"
+    },
+    {
+      "id": "r4",
+      "title": "[08시] 모두투어",
+      "amt": 12,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1287751"
+    },
+    {
+      "id": "r5",
+      "title": "[17시] 파파존스",
+      "amt": 12,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1274912"
+    },
+    {
+      "id": "r6",
+      "title": "마이카 (최대 12원)",
+      "amt": 12,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://mycar.naver.com/?from=infoPush"
+    },
+    {
+      "id": "r7",
+      "title": "[14시] 매일 브랜드 뽑기",
+      "amt": 10,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/branddraw/?from=pointtab"
+    },
+    {
+      "id": "r8",
+      "title": "결제홈 15초 스크롤 (월5회)",
+      "amt": 10,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://new-m.pay.naver.com/historybenefit/home"
+    },
+    {
+      "id": "r9",
+      "title": "Npay 홈 클릭",
+      "amt": 3,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://home.pay.naver.com/?from=main_pay_icon"
+    },
+    {
+      "id": "r10",
+      "title": "Npay 홈 (서브)",
+      "amt": 3,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://home.pay.naver.com/?from=pay_main"
+    },
+    {
+      "id": "r11",
+      "title": "우리 클릭 적립",
+      "amt": 2,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261208_2612_1520"
+    },
+    {
+      "id": "r12",
+      "title": "덴프스",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1155883"
+    },
+    {
+      "id": "r13",
+      "title": "진주햄",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1002667"
+    },
+    {
+      "id": "r14",
+      "title": "[10시] 즉시적립 혜택",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/67823"
+    },
+    {
+      "id": "r15",
+      "title": "쇼핑라이브",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
+    },
+    {
+      "id": "r16",
+      "title": "Npay 혜택",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261228"
+    },
+    {
+      "id": "r17",
+      "title": "Npay 우리카드",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_wooricard_261228"
+    },
+    {
+      "id": "r18",
+      "title": "Npay 해외QR결제 중국",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261228"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "app": "캐시닥·타임스프레드·지니어트",
+      "quiz": "리비힐 엑소좀 앰플 (숫자 / ㄱㅇㅇ / ㅎㅋㅇ)",
+      "answer": "1 / 고영양 / 홈케어",
+      "factor": 0.7
+    },
+    {
+      "id": "q2",
+      "app": "캐시닥·타임스프레드·지니어트",
+      "quiz": "소휘 샐러드구미 가성비식단 (ㅎㅅ / ㅇㄹ / ㅇㅊ / 숫자)",
+      "answer": "핵심 / 원료 / 야채 / 90",
+      "factor": 0.7
+    },
+    {
+      "id": "q3",
+      "app": "캐시닥·타임스프레드·지니어트",
+      "quiz": "소휘 샐러드구미 샐러드 한 팩 값",
+      "answer": "야채 / 균형 / 식이섬유",
+      "factor": 0.7
+    },
+    {
+      "id": "q4",
+      "app": "캐시닥·타임스프레드·지니어트",
+      "quiz": "타임스프레드 최애 연예인 캘린더 구독",
+      "answer": "구독 / 캘린더 / 구독하기 / 구독캘린더 / 개별일정 / 연예인",
+      "factor": 0.7
+    },
+    {
+      "id": "q5",
+      "app": "캐시닥·타임스프레드·지니어트",
+      "quiz": "페르니 메디테이션 향기로운 탈모케어",
+      "answer": "독일산 / 녹나무잎 / 하수오뿌리 / 유해성분무첨가",
+      "factor": 0.7
+    },
+    {
+      "id": "q6",
+      "app": "캐시닥·타임스프레드·지니어트",
+      "quiz": "일상미당 콩쑥개떡 우리가족 최애 간식",
+      "answer": "송편 / 국내산 / 해풍쑥 / 해썹인증",
+      "factor": 0.7
+    },
+    {
+      "id": "q7",
+      "app": "캐시워크 돈버는퀴즈",
+      "quiz": "키움증권 중개형ISA 첫 계좌개설",
+      "answer": "15000",
+      "factor": 0.7
+    },
+    {
+      "id": "q8",
+      "app": "캐시워크 돈버는퀴즈",
+      "quiz": "소휘 샐러드 구미 (숫자 / ㅇㅊ / ㅎㅅ / ㅇㄹ)",
+      "answer": "90 / 야채 / 핵심 / 원료",
+      "factor": 0.7
+    },
+    {
+      "id": "q9",
+      "app": "캐시워크 돈버는퀴즈",
+      "quiz": "금융인증서 혜택라운지 감사이벤트",
+      "answer": "연말연시 / 금융인증서 / 주간챌린지",
+      "factor": 0.7
+    },
+    {
+      "id": "q10",
+      "app": "캐시워크 돈버는퀴즈",
+      "quiz": "멜라듀스 미백크림 피부 ㅇㅇ 케어",
+      "answer": "장벽",
+      "factor": 0.7
+    },
+    {
+      "id": "q11",
+      "app": "캐시워크 돈버는퀴즈",
+      "quiz": "원씽 유기농 호호바 오일 보습/ㅇㅇ",
+      "answer": "영양",
+      "factor": 0.7
+    },
+    {
+      "id": "q12",
+      "app": "캐시워크 돈버는퀴즈",
+      "quiz": "일양약품 바나바리프 선착순 OOOO개",
+      "answer": "1000",
+      "factor": 0.7
+    },
+    {
+      "id": "q13",
+      "app": "캐시워크 돈버는퀴즈",
+      "quiz": "순수식품 종합비타민 6개월 특가",
+      "answer": "14940",
+      "factor": 0.7
+    },
+    {
+      "id": "q14",
+      "app": "OK캐쉬백 오퀴즈",
+      "quiz": "오전 11시 나비엔매직 최대혜택가 BEST제품",
+      "answer": "말",
+      "factor": 1.0
+    }
+  ],
+  "public": [
+    {
+      "id": "p1",
+      "title": "경기문화재단 2026 고객소통채널 만족도 조사 (팔로우 불필요)",
+      "prize": "GS25 2천원 (300명)",
+      "due": "2026-12-28 23:59",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZEkNvsSC-AUp7UPAo_0B0KoZo0xmlur5A40WGzwvPJ0XlSg/viewform"
+    },
+    {
+      "id": "p2",
+      "title": "건설근로자공제회 겨울철 낱말 퀴즈 (정답: 가로 방진망·난방기·제동장치·안전대 / 세로 방한복·손난로·제설제·작업대)",
+      "prize": "메가커피 상품권",
+      "due": "2026-12-29",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtogpS8OlCVRXD0tSkSKhraArBs2tgusnXUhfwzDNZXR9e_Q/viewform"
+    },
+    {
+      "id": "p3",
+      "title": "2026 정부24 개선의견 이벤트 (팔로우 불필요)",
+      "prize": "네이버페이 1만원 (400명)",
+      "due": "2026-12-30 23:59",
+      "url": "https://intraplus.gov.kr/mngpor/otsd/surveyMng/srvyUrl.do?param=6d454e1b8902a98ce3a262f056e443932682f8aef8e9b22071cfa111b3d3db38:6c60e1d6e425c35b8af67a9d8dbe4949:lHdVIpeyQ1mgAUY+ndvITspRZJaiHMplLsImCR3IfHAMOfs4LUqozbvhd/9CLPalD1WoqpjxokIDjcjli6WuNA=="
+    },
+    {
+      "id": "p4",
+      "title": "한국콘텐츠진흥원(KOCCA) SNS·정책 체감도 조사 (미구독 참여 가능)",
+      "prize": "네이버페이 1만원 (250명)",
+      "due": "2026-12-30 23:59",
+      "url": "https://form.naver.com/response/9y1ZKj5HJeS"
+    },
+    {
+      "id": "p5",
+      "title": "통일플러스센터 홈페이지 만족도 조사",
+      "prize": "스타벅스 Tall (50명)",
+      "due": "2026-12-31",
+      "url": "https://form.naver.com/response/59eD6Nhi0bG"
+    },
+    {
+      "id": "p6",
+      "title": "2028 G20 인천 유치 응원 서명",
+      "prize": "신세계 3만원(20명)·커피(200명)",
+      "due": "2026-12-31 23:59",
+      "url": "https://campaign.daum-kg.net/2028g20incheon/m/index.html"
+    },
+    {
+      "id": "p7",
+      "title": "광주인재평생교육진흥원 웹진 만족도 조사 (전국 참여 가능)",
+      "prize": "배민 5만원(10)·올영 1만원(10)·커피(200)",
+      "due": "2027-01-05 23:30",
+      "url": "https://form.naver.com/response/KPHI7f3KADj"
+    }
+  ],
+  "content_hash": "4b45d3ed39322474",
+  "errors": []
+}
