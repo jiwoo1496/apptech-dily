@@ -1,0 +1,37 @@
+name: Collect apptech data
+
+on:
+  schedule:
+    # 매일 07:30 KST (UTC 22:30)
+    - cron: '30 22 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Collect public data
+        run: python scripts/collect.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          if git diff --cached --quiet; then
+            echo "data/latest.json 변경 없음 - 커밋 생략"
+          else
+            git commit -m "chore: update apptech data $(TZ=Asia/Seoul date +%F)"
+            git push
+          fi
