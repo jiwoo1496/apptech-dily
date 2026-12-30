@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T13:18:41+09:00",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T11:53:03+09:00",
   "rewards": [
     {
       "id": "r1",
@@ -100,27 +100,35 @@
     },
     {
       "id": "r13",
+      "title": "LG생활건강 건강기능식품몰",
+      "amt": 15,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026123001_2612_1035"
+    },
+    {
+      "id": "r14",
       "title": "Npay 혜택",
       "amt": 1,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261229"
-    },
-    {
-      "id": "r14",
-      "title": "제거죠스",
-      "amt": 1,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1313814"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261230"
     },
     {
       "id": "r15",
-      "title": "뉴트리원",
+      "title": "Npay 보험 상담",
       "amt": 1,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1044636"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_advice_261230"
+    },
+    {
+      "id": "r16",
+      "title": "버드앱 최초 접속",
+      "amt": 400,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1318641"
     }
   ],
   "quiz": [
@@ -274,6 +282,6 @@
       "url": "https://form.naver.com/response/KPHI7f3KADj"
     }
   ],
-  "content_hash": "887b85d7997ce65b",
+  "content_hash": "d341aaa33dbbcb89",
   "errors": []
 }
