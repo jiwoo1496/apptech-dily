@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T11:53:03+09:00",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T11:53:16+09:00",
   "rewards": [
     {
       "id": "r1",
@@ -100,35 +100,43 @@
     },
     {
       "id": "r13",
-      "title": "LG생활건강 건강기능식품몰",
+      "title": "이케아 코리아",
       "amt": 15,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026123001_2612_1035"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026123101_2701_1213"
     },
     {
       "id": "r14",
+      "title": "Npay 우리체크카드",
+      "amt": 5,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120706_2612_1231"
+    },
+    {
+      "id": "r15",
       "title": "Npay 혜택",
       "amt": 1,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261230"
-    },
-    {
-      "id": "r15",
-      "title": "Npay 보험 상담",
-      "amt": 1,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_advice_261230"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261231"
     },
     {
       "id": "r16",
-      "title": "버드앱 최초 접속",
-      "amt": 400,
+      "title": "Npay 주택화재보험",
+      "amt": 1,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1318641"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_homefire_261231"
+    },
+    {
+      "id": "r17",
+      "title": "Npay 머니카드 Y",
+      "amt": 1,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_moneycardY_261231"
     }
   ],
   "quiz": [
@@ -282,6 +290,6 @@
       "url": "https://form.naver.com/response/KPHI7f3KADj"
     }
   ],
-  "content_hash": "d341aaa33dbbcb89",
+  "content_hash": "a574ef1e226d9377",
   "errors": []
 }
