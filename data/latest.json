@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T11:53:16+09:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T11:59:29+09:00",
   "rewards": [
     {
       "id": "r1",
@@ -36,6 +36,14 @@
     },
     {
       "id": "r5",
+      "title": "[14시] 단꿈m 인스타그램 팔로우",
+      "amt": 180,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1323714"
+    },
+    {
+      "id": "r6",
       "title": "[17시] 파파존스",
       "amt": 12,
       "unit": "원",
@@ -43,7 +51,7 @@
       "url": "https://ofw.adison.co/u/naverpay/ads/1274912"
     },
     {
-      "id": "r6",
+      "id": "r7",
       "title": "Npay 홈",
       "amt": 3,
       "unit": "원",
@@ -51,7 +59,7 @@
       "url": "https://home.pay.naver.com/?from=main_pay_icon"
     },
     {
-      "id": "r7",
+      "id": "r8",
       "title": "Npay 홈",
       "amt": 3,
       "unit": "원",
@@ -59,7 +67,7 @@
       "url": "https://home.pay.naver.com/?from=pay_main"
     },
     {
-      "id": "r8",
+      "id": "r9",
       "title": "쇼핑라이브",
       "amt": 1,
       "unit": "원",
@@ -67,7 +75,7 @@
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
     },
     {
-      "id": "r9",
+      "id": "r10",
       "title": "연금 혜택 확인 (주간)",
       "amt": 20,
       "unit": "원",
@@ -75,7 +83,7 @@
       "url": "https://ofw.adison.co/u/naverpay/ads/730013"
     },
     {
-      "id": "r10",
+      "id": "r11",
       "title": "연금 혜택 확인",
       "amt": 20,
       "unit": "원",
@@ -83,7 +91,7 @@
       "url": "https://insurance.pay.naver.com/?inflow=point_category"
     },
     {
-      "id": "r11",
+      "id": "r12",
       "title": "결제홈 15초 (월5회)",
       "amt": 10,
       "unit": "원",
@@ -91,7 +99,7 @@
       "url": "https://new-m.pay.naver.com/historybenefit/home"
     },
     {
-      "id": "r12",
+      "id": "r13",
       "title": "마이카 최대 12원",
       "amt": 12,
       "unit": "원",
@@ -99,44 +107,68 @@
       "url": "https://mycar.naver.com/?from=infoPush"
     },
     {
-      "id": "r13",
-      "title": "이케아 코리아",
+      "id": "r14",
+      "title": "네이버 버드",
       "amt": 15,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026123101_2701_1213"
-    },
-    {
-      "id": "r14",
-      "title": "Npay 우리체크카드",
-      "amt": 5,
-      "unit": "원",
-      "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120706_2612_1231"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2027010101_2701_1223"
     },
     {
       "id": "r15",
+      "title": "네이버 버드 10원 1",
+      "amt": 10,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_270101_1226"
+    },
+    {
+      "id": "r16",
+      "title": "네이버 버드 10원 2",
+      "amt": 10,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_270101_1266"
+    },
+    {
+      "id": "r17",
+      "title": "미래에셋증권",
+      "amt": 2,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20270101_2701_1016"
+    },
+    {
+      "id": "r18",
+      "title": "한국투자증권",
+      "amt": 2,
+      "unit": "원",
+      "source": "npaycoin",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20270101_2701_1001"
+    },
+    {
+      "id": "r19",
       "title": "Npay 혜택",
       "amt": 1,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261231"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_270101"
     },
     {
-      "id": "r16",
-      "title": "Npay 주택화재보험",
+      "id": "r20",
+      "title": "Npay 삼성페이",
       "amt": 1,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_homefire_261231"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_spay_270101"
     },
     {
-      "id": "r17",
-      "title": "Npay 머니카드 Y",
+      "id": "r21",
+      "title": "코카콜라",
       "amt": 1,
       "unit": "원",
       "source": "npaycoin",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_moneycardY_261231"
+      "url": "https://ofw.adison.co/u/naverpay/ads/997288"
     }
   ],
   "quiz": [
@@ -290,6 +322,6 @@
       "url": "https://form.naver.com/response/KPHI7f3KADj"
     }
   ],
-  "content_hash": "a574ef1e226d9377",
+  "content_hash": "ccefd7c242cba671",
   "errors": []
 }
